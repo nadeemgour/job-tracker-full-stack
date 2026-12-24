@@ -1,0 +1,120 @@
+
+.home-page {
+    background: #0B1120;
+    color: #F8FAFC;
+    min-height: 100vh;
+}
+
+.hero-section {
+    min-height: 100vh;
+}
+
+.hero-badge {
+    display: inline-block;
+    padding: 8px 16px;
+    border: 1px solid #263653;
+    border-radius: 30px;
+    color: #60A5FA;
+    font-size: 14px;
+    background: #151F32;
+}
+
+.hero-title {
+    font-size: clamp(2.5rem, 5vw, 4.5rem);
+    font-weight: 800;
+    line-height: 1.15;
+    letter-spacing: -2px;
+}
+
+.hero-title span {
+    color: #3B82F6;
+}
+
+.hero-description {
+    color: #94A3B8;
+    font-size: 18px;
+    line-height: 1.8;
+    max-width: 520px;
+}
+
+.hero-note {
+    color: #64748B;
+    font-size: 14px;
+}
+
+.preview-card {
+    background: #151F32;
+    border: 1px solid #263653;
+    border-radius: 18px;
+    padding: 28px;
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.3);
+}
+
+.preview-dot {
+    height: 10px;
+    width: 10px;
+    background: #22C55E;
+    border-radius: 50%;
+}
+
+.stat-preview {
+    background: #1E293B;
+    padding: 18px;
+    border-radius: 12px;
+}
+
+.stat-preview p {
+    color: #94A3B8;
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.stat-preview h3 {
+    color: #F8FAFC;
+    font-weight: 700;
+    margin: 0;
+}
+
+.application-preview {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 0;
+    border-bottom: 1px solid #263653;
+}
+
+.application-preview strong {
+    display: block;
+    color: #F8FAFC;
+}
+
+.application-preview small {
+    display: block;
+    color: #94A3B8;
+    margin-top: 4px;
+}
+
+.status-applied,
+.status-interview,
+.status-offer {
+    font-size: 12px;
+    padding: 6px 10px;
+    border-radius: 20px;
+    white-space: nowrap;
+}
+
+.status-applied {
+    color: #60A5FA;
+    background: #1E3A5F;
+}
+
+.status-interview {
+    color: #FBBF24;
+    background: #422D0A;
+}
+
+.status-offer {
+    color: #4ADE80;
+    background: #123B2A;
+}
